@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>WED Mini Project</title>
+<style>
+body{margin:0;font-family:Arial;background:#fff7ed;text-align:center;}
+header{background:#7f1d1d;color:white;padding:40px;}
+header h1{margin:0;font-size:40px;}
+nav{background:#111827;padding:13px;}
+nav a{color:white;text-decoration:none;margin:18px;font-weight:bold;}
+section{padding:25px;}
+h2{color:#7f1d1d;font-size:30px;}
+.card{display:inline-block;width:250px;background:white;margin:12px;padding:20px;border-radius:12px;box-shadow:0 2px 8px #ccc;vertical-align:top;}
+.card h3{color:#b91c1c;}
+.price{color:green;font-size:20px;font-weight:bold;}
+button{background:#b91c1c;color:white;border:none;padding:10px 22px;border-radius:6px;font-size:16px;}
+footer{background:#111827;color:white;padding:16px;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>WED Mini Project</h1>
+<p>🍽️ Spice Hub Restaurant Website</p>
+<p>Web Development Application</p>
+<button>Order Now</button>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<h2>Welcome to Spice Hub</h2>
+<p>Amchyakade fresh, tasty ani swast jevan milta.</p>
+</section>
+
+<section id="menu">
+<h2>Our Menu</h2>
+
+<div class="card">
+<h3>🍛 Veg Thali</h3>
+<p>Dal, Sabji, Roti, Rice, Salad</p>
+<p class="price">₹149</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<h3>🍗 Chicken Biryani</h3>
+<p>Spicy Biryani with Raita</p>
+<p class="price">₹249</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<h3>🍕 Pizza</h3>
+<p>Cheese Pizza with Toppings</p>
+<p class="price">₹199</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<h3>🍔 Burger</h3>
+<p>Veg Burger with French Fries</p>
+<p class="price">₹99</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<h3>🍜 Hakka Noodles</h3>
+<p>Veg Noodles Chinese Style</p>
+<p class="price">₹129</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<h3>🍨 Ice Cream</h3>
+<p>Vanilla, Chocolate, Strawberry</p>
+<p class="price">₹79</p>
+<button>Add to Cart</button>
+</div>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>Spice Hub 2020 pasun lokanna changla jevan det ahe. Jevan ekdam fresh asta.</p>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>📍 Pune, Maharashtra</p>
+<p>📞 Mobile: 9876543210</p>
+<p>⏰ Time: 10 AM to 10 PM</p>
+</section>
+
+<footer>
+<p>© 2026 Spice Hub Restaurant</p>
+<p>Web Development Application - Mini Project</p>
+<p>By Pralhad Rahekar</p>
+</footer>
+
+</body>
+</html>
